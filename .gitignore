@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+bead_movie_seed*.npy
