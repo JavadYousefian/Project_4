@@ -7,7 +7,7 @@ bead_movie.npy is a simulated microscope movie of one bead doing Brownian motion
   1. Find the bead's centroid in every frame.
   2. Take the steps between frames, in meters.
   3. D = mean squared step / (4 dt)
-  4. eta = kB T / (6 pi a D), then compare with the table in README.md.
+  4. eta = kB T / (6 pi a D)
 
 Note to students: Fill in the TODOs
 """
@@ -30,7 +30,8 @@ plt.imshow(frames[0], cmap="gray")
 plt.title("Frame 0")
 plt.show()
 
-yy, xx = np.indices(frames[0].shape)   # y (row) and x (column) of every pixel
+# y (row) and x (column) of every pixel
+yy, xx = np.indices(frames[0].shape)   
 
 
 def centroid(frame):
@@ -55,5 +56,5 @@ eta = None
 if D is None or eta is None:
     print("Positions found. Now fill in the TODOs for steps, D and eta.")
 else:
-    print(f"D   = {D * 1e12:.2f} um^2/s")
+    print(f"D = {D * 1e12:.2f} um^2/s")
     print(f"eta = {eta * 1e3:.2f} mPa s  ->  which liquid? See the table in README.md and answer:))")
