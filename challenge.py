@@ -9,7 +9,7 @@ bead_movie.npy is a simulated microscope movie of one bead doing Brownian motion
   3. D = mean squared step / (4 dt)
   4. eta = kB T / (6 pi a D), then compare with the table in README.md.
 
-Fill in the TODOs, then run:  python challenge.py
+Note to students: Fill in the TODOs
 """
 import numpy as np
 import matplotlib.pyplot as plt
@@ -56,4 +56,4 @@ if D is None or eta is None:
     print("Positions found. Now fill in the TODOs for steps, D and eta.")
 else:
     print(f"D   = {D * 1e12:.2f} um^2/s")
-    print(f"eta = {eta * 1e3:.2f} mPa s  ->  which liquid? See the table in README.md")
+    print(f"eta = {eta * 1e3:.2f} mPa s  ->  which liquid? See the table in README.md and answer:))")
