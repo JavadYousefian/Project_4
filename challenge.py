@@ -14,6 +14,8 @@ Note to students: Fill in the TODOs
 import numpy as np
 import matplotlib.pyplot as plt
 
+# Variables you use and do not need to write yourself
+# This is since we wanted to have you focused on just other parts and have enough time for that
 kB = 1.380649e-23   # Boltzmann constant, J/K
 T = 293.0           # temperature, K (20 °C)
 a = 0.5e-6          # bead radius, m
