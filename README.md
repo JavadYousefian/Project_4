@@ -78,4 +78,4 @@ You need numpy and matplotlib (`pip install -r requirements.txt`).
 
 ## Solution
 
-Right after the work time we push `solution.py` and `simulate_movie.py`, the script that made the movie. Run `git pull` to get them.
+Right after the work time we push `solution.py`. Run `git pull` to get them.
