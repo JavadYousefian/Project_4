@@ -10,7 +10,7 @@ A bead a micron across never sits still: molecules of the liquid around it kick 
 
 ```bash
 git clone https://github.com/JavadYousefian/Project_4.git
-cd tracking-tutorial
+
 python challenge.py
 ```
 
