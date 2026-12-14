@@ -7,13 +7,15 @@ bead_movie.npy is a simulated microscope movie of one bead doing Brownian motion
   1. Find the bead's centroid in every frame.
   2. Take the steps between frames, in meters.
   3. D = mean squared step / (4 dt)
-  4. eta = kB T / (6 pi a D), then compare with the table in README.md.
+  4. eta = kB T / (6 pi a D)
 
 Note to students: Fill in the TODOs
 """
 import numpy as np
 import matplotlib.pyplot as plt
 
+# Variables you use and do not need to write yourself
+# This is since we wanted to have you focused on just other parts and have enough time for that
 kB = 1.380649e-23   # Boltzmann constant, J/K
 T = 293.0           # temperature, K (20 °C)
 a = 0.5e-6          # bead radius, m
@@ -25,19 +27,19 @@ px = 0.2e-6         # pixel size, m
 frames = np.load("bead_movie.npy").astype(float)
 print("movie:", frames.shape)
 
-# Look at the first frame: the bright spot is the bead. Close the window to go on.
+
 plt.imshow(frames[0], cmap="gray")
 plt.title("Frame 0")
 plt.show()
 
-yy, xx = np.indices(frames[0].shape)   # y (row) and x (column) of every pixel
+# y (row) and x (column) of every pixel
+yy, xx = np.indices(frames[0].shape)   
 
 
 def centroid(frame):
     """Return the bead's position (x, y) in pixels: a brightness-weighted average."""
     # TODO: weights w = frame - 20 where frame > 60, and 0 everywhere else (np.where)
     # TODO: x = sum of w * xx divided by sum of w; the same for y
-    raise NotImplementedError("fill in centroid()")
 
 
 # 1. The bead's position in every frame, in pixels: shape (200, 2)
@@ -46,14 +48,14 @@ positions = np.array([centroid(f) for f in frames])
 # 2. TODO: steps between frames, converted to meters (np.diff)
 steps = None
 
-# 3. TODO: D = mean squared step / (4 dt), in m^2/s
+# 3. TODO: Calc Diffusion
 D = None
 
-# 4. TODO: eta = kB T / (6 pi a D), in Pa s
+# 4. TODO: Write formula for viscosity
 eta = None
 
 if D is None or eta is None:
     print("Positions found. Now fill in the TODOs for steps, D and eta.")
 else:
-    print(f"D   = {D * 1e12:.2f} um^2/s")
-    print(f"eta = {eta * 1e3:.2f} mPa s  ->  which liquid? See the table in README.md and answer:))")
+    print(f"D = {D * 1e12:.2f} um^2/s")
+    print(f"eta = {eta * 1e3:.2f} mPa s  ->  which liquid? See the table in README.md and answer :))")
